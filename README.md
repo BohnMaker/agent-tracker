@@ -137,12 +137,12 @@
 
 ## 安装
 
-### 方式一：TPM 一键安装（推荐，配合 [tmux 配置仓库](https://github.com/BohnChen/tmux)）
+### 方式一：TPM 一键安装（推荐，配合 [tmux 配置仓库](https://github.com/BohnMaker/tmux)）
 
 在 tmux 配置仓库中已注册本仓库为插件。新机器上：
 
 ```bash
-git clone https://github.com/BohnChen/tmux.git ~/.config/tmux
+git clone https://github.com/BohnMaker/tmux.git ~/.config/tmux
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 tmux   # 然后按 C-s M-F12
 ```
@@ -153,7 +153,7 @@ TPM 会克隆本仓库，随后 `agent-tracker.tmux` 引导脚本自动完成：
 ### 方式二：手动安装
 
 ```bash
-git clone https://github.com/BohnChen/agent-tracker.git ~/.config/agent-tracker
+git clone https://github.com/BohnMaker/agent-tracker.git ~/.config/agent-tracker
 cd ~/.config/agent-tracker
 
 ./install.sh                      # 编译 bin/agent、bin/tracker-server、bin/tracker-mcp
